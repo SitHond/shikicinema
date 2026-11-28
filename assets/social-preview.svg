@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="ShikiRIP Cinema — Enhancing your anime experience.">
+  <title>ShikiRIP Cinema — Enhancing your anime experience.</title>
+  <!-- GitHub social preview (Settings → General → Social preview), 1280×640. -->
+  <defs><style>.mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; } .head { font-family: 'Space Grotesk', Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }</style></defs>
+  <rect width="1280" height="640" fill="#0D0E12"/>
+  <rect x="32.5" y="32.5" width="1215" height="575" rx="12" fill="none" stroke="#30313A"/>
+  <text x="96" y="118" class="mono" font-size="18" letter-spacing="3" fill="#8B8C97">SITHOND / PROJECTS</text>
+  <text x="1184" y="118" class="mono" font-size="18" letter-spacing="3" fill="#8B8C97" text-anchor="end">WEB / EXTENSION</text>
+  <g transform="translate(96 178)"><g fill="none" stroke="#6E6F7A" stroke-width="3" stroke-linecap="square"><path d="M6 22 V6 H22"/><path d="M74 6 H90 V22"/><path d="M90 74 V90 H74"/><path d="M22 90 H6 V74"/></g><g transform="translate(22 22) scale(2.1667)" fill="none" stroke="#A39AF5" stroke-width="1.477" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9M12.4 3.4l3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></g></g>
+  <text x="90" y="372" class="head" font-size="94.8" font-weight="700" fill="#F0F0F3">ShikiRIP Cinema<tspan fill="#A39AF5">.</tspan></text>
+  <text x="96" y="432" class="head" font-size="34" fill="#B4B5BF">Enhancing your anime experience.</text>
+  <g transform="translate(1020 296) scale(6.8333)" fill="none" stroke="#A39AF5" stroke-width="0.351" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9M12.4 3.4l3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></g>
+  <line x1="96" y1="500" x2="1184" y2="500" stroke="#30313A"/>
+  <text x="96" y="550" class="mono" font-size="18" fill="#8B8C97">sithond.com</text>
+  <text x="1184" y="550" class="mono" font-size="18" fill="#8B8C97" text-anchor="end">Built with curiosity.</text>
+</svg>
