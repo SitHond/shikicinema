@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<img src="assets/screenshots/player.png" width="900" alt="Плеер на странице аниме">
+<img src="assets/preview/player.png" width="900" alt="Плеер на странице аниме">
 
 <sub>Плеер на странице аниме в Shikimori</sub>
 
@@ -143,7 +143,7 @@ SITHOND_CLIENT_SECRET=local-dev
 
 <div align="center">
 
-<img src="assets/screenshots/settings.png" width="900" alt="Настройки расширения">
+<img src="assets/preview/settings.png" width="900" alt="Настройки расширения">
 
 <sub>Настройки расширения: язык, тема, домен Shikimori, фильтр доменов</sub>
 

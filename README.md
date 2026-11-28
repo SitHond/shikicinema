@@ -47,7 +47,7 @@ A fork of Shikicinema: a browser extension that brings back online anime watchin
 
 <div align="center">
 
-<img src="assets/screenshots/player.png" width="900" alt="Player on an anime page">
+<img src="assets/preview/player.png" width="900" alt="Player on an anime page">
 
 <sub>The player on a Shikimori anime page</sub>
 
@@ -143,7 +143,7 @@ Supported endpoints: `PUT /oauth/token`, `GET /api/shikivideos/:animeId`, `GET /
 
 <div align="center">
 
-<img src="assets/screenshots/settings.png" width="900" alt="Extension settings">
+<img src="assets/preview/settings.png" width="900" alt="Extension settings">
 
 <sub>Extension settings: language, theme, Shikimori domain, domain filter (Russian UI)</sub>
 
