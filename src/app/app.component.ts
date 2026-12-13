@@ -30,7 +30,11 @@ import {
     take,
     tap,
 } from 'rxjs/operators';
-import { detectShikimoriDomainAction, fetchShikimoriDomainsListAction, updateShikimoriDomainAction } from '@app/store/shikimori/actions';
+import {
+    detectShikimoriDomainAction,
+    fetchShikimoriDomainsListAction,
+    updateShikimoriDomainAction,
+} from '@app/store/shikimori/actions';
 import { environment } from '@app-env/environment';
 import { getCurrentUserAction } from '@app/store/shikimori/actions/get-current-user.action';
 import { selectCacheLastCheckUp } from '@app/store/cache/selectors/cache.selectors';
