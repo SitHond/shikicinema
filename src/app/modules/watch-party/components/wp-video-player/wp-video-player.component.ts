@@ -25,6 +25,7 @@ import { CvhClient } from '@app/shared/services/cvh-client.service';
 import { CvhPlaylistResponse } from '@app/shared/types/cvh';
 import { ShikicinemaApiService } from '@app/shared/services/shikicinema-api.service';
 import { WatchPartyService } from '@app/modules/watch-party/watch-party.service';
+import { createHls } from '@app/shared/utils/create-hls.function';
 
 type PlayerState = 'idle' | 'loading' | 'ready' | 'error';
 
@@ -266,7 +267,7 @@ export class WpVideoPlayerComponent implements AfterViewInit, OnChanges, OnDestr
         if (url.includes('.m3u8')) {
             if (Hls.isSupported()) {
                 this.hlsActive = true;
-                this.hls = new Hls({ enableWorker: true, lowLatencyMode: false });
+                this.hls = createHls();
                 this.hls.loadSource(url);
                 this.hls.attachMedia(v);
                 this.hls.on(Hls.Events.MANIFEST_PARSED, () => {

@@ -21,6 +21,8 @@ import { Subject, fromEvent } from 'rxjs';
 import { debounceTime, tap } from 'rxjs/operators';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
+import { createHls } from '@app/shared/utils/create-hls.function';
+
 const TIMING_PREFIX = 'sp:t:';
 const TIMING_SAVE_EVERY_S = 5;
 const TIMING_MIN_S = 5;
@@ -238,7 +240,7 @@ export class ShikiPlayerComponent implements OnDestroy {
     private attachToVideo(video: HTMLVideoElement, url: string, seekTo?: number): void {
         this.destroyHls();
         if (url.includes('.m3u8') && Hls.isSupported()) {
-            this.hls = new Hls({ enableWorker: true, lowLatencyMode: false });
+            this.hls = createHls();
             this.hls.loadSource(url);
             this.hls.attachMedia(video);
             if (seekTo !== null && seekTo > 0) {
